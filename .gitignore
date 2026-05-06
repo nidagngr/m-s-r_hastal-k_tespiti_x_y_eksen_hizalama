@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+Mısır_hastalık_projesi/test_out/
+Mısır_hastalık_projesi/test_out_bypass/
+Mısır_hastalık_projesi/test_out_gate/
+Mısır_hastalık_projesi/_dbg_patch/
